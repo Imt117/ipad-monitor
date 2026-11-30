@@ -1,5 +1,47 @@
 {
-  "fetchedAt": "2026-11-30 10:43:40",
-  "count": 0,
-  "items": []
+  "fetchedAt": "2026-11-30 23:47:40",
+  "count": 2,
+  "items": [
+    {
+      "sku": "100292537926",
+      "title": "【9成新】Apple/苹果 iPad Pro11英寸 M5芯片 2025年新款平板电脑 256G WLAN版 银色 【图片 价格 品牌 评论】-京东",
+      "price": 7599.0,
+      "condition": [
+        "9成新"
+      ],
+      "link": "https://item.m.jd.com/product/100292537926.html",
+      "venderId": null,
+      "shopName": "拍拍二手自营专区",
+      "jdPrice": 7599.0,
+      "salePrice": 7599.0,
+      "stockText": "有货",
+      "selectableCount": 2,
+      "inspects": [
+        {
+          "inspectSkuId": "125959217899554",
+          "price": 7599.0
+        },
+        {
+          "inspectSkuId": "129449935771660",
+          "price": 7599.0
+        }
+      ]
+    },
+    {
+      "sku": "100362417026",
+      "title": "Apple/苹果 iPad Pro11英寸 M5芯片 2025年新款平板电脑 256G WLAN版 深空黑色 资源机【图片 价格 品牌 评论】-京东",
+      "price": 8288.0,
+      "condition": [
+        "资源机"
+      ],
+      "link": "https://item.m.jd.com/product/100362417026.html",
+      "venderId": null,
+      "shopName": "拍拍二手Apple产品自营旗舰店",
+      "jdPrice": 8288.0,
+      "salePrice": 8999.0,
+      "stockText": "有货",
+      "selectableCount": 0,
+      "inspects": []
+    }
+  ]
 }
