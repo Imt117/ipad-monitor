@@ -1,5 +1,51 @@
 {
-  "fetchedAt": "2026-12-07 14:22:43",
-  "count": 0,
-  "items": []
+  "fetchedAt": "2026-12-08 03:53:24",
+  "count": 2,
+  "items": [
+    {
+      "sku": "100221150293",
+      "title": "【95成新】Apple/苹果 iPad Pro11英寸 M5芯片 2025年新款平板电脑 256G eSIM版 银色 【图片 价格 品牌 评论】-京东",
+      "price": 7729.0,
+      "condition": [
+        "95成新"
+      ],
+      "link": "https://item.m.jd.com/product/100221150293.html",
+      "venderId": null,
+      "shopName": "拍拍二手自营专区",
+      "jdPrice": 7729.0,
+      "salePrice": 7729.0,
+      "stockText": "预订",
+      "selectableCount": 0,
+      "inspects": []
+    },
+    {
+      "sku": "100292441626",
+      "title": "【99成新】Apple/苹果 iPad Pro11英寸 M5芯片 2025年新款平板电脑 256G WLAN版 深空黑色 【图片 价格 品牌 评论】-京东",
+      "price": 7769.0,
+      "condition": [
+        "99成新"
+      ],
+      "link": "https://item.m.jd.com/product/100292441626.html",
+      "venderId": null,
+      "shopName": "拍拍二手自营专区",
+      "jdPrice": 7769.0,
+      "salePrice": 7769.0,
+      "stockText": "有货",
+      "selectableCount": 3,
+      "inspects": [
+        {
+          "inspectSkuId": "131261480843270",
+          "price": 7769.0
+        },
+        {
+          "inspectSkuId": "130497808708612",
+          "price": 7899.0
+        },
+        {
+          "inspectSkuId": "130259112452096",
+          "price": 7899.0
+        }
+      ]
+    }
+  ]
 }
